@@ -1,0 +1,22 @@
+{
+  "calm": [
+    "/ambience/calm/calm_01.mp3",
+    "/ambience/calm/calm_02.mp3",
+    "/ambience/calm/calm_03.mp3",
+    "/ambience/calm/calm_04.mp3",
+    "/ambience/calm/calm_05.mp3",
+    "/ambience/calm/calm_06.mp3"
+  ],
+  "sad": [
+    "/ambience/sad/sad_01.mp3",
+    "/ambience/sad/sad_02.mp3"
+  ],
+  "dreamy": [
+    "/ambience/dreamy/dreamy_01.mp3",
+    "/ambience/dreamy/dreamy_02.mp3"
+  ],
+  "energetic": [
+    "/ambience/dreamy/dreamy_01.mp3",
+    "/ambience/dreamy/dreamy_02.mp3"
+  ]
+}

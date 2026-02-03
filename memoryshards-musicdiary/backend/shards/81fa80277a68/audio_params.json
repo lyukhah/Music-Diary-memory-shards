@@ -1,0 +1,23 @@
+{
+  "mood": "energetic",
+  "features": {
+    "energy": 0.3020833333333333,
+    "calm": 0.2,
+    "sad": 0.16041666666666665,
+    "dreamy": 0.15,
+    "length": 1.0
+  },
+  "segments": 9,
+  "chunk_ms": 1344,
+  "crossfade_ms": 121,
+  "lowpass_hz": 5981,
+  "layers": 1,
+  "stretch": [
+    1.0,
+    1.18
+  ],
+  "target_dbfs": -18.214583333333334,
+  "gain": 0,
+  "stereo_width": 0.0,
+  "shimmer": 0.0
+}

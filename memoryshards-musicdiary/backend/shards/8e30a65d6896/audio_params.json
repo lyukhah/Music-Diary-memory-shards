@@ -1,0 +1,23 @@
+{
+  "mood": "sad",
+  "features": {
+    "energy": 0.25,
+    "calm": 0.2380952380952381,
+    "sad": 0.16904761904761906,
+    "dreamy": 0.15,
+    "length": 1.0
+  },
+  "segments": 6,
+  "chunk_ms": 1401,
+  "crossfade_ms": 134,
+  "lowpass_hz": 1899,
+  "layers": 1,
+  "stretch": [
+    0.92,
+    1.0
+  ],
+  "target_dbfs": -18.445238095238096,
+  "gain": -4,
+  "stereo_width": 0.20952380952380953,
+  "shimmer": 0.0
+}

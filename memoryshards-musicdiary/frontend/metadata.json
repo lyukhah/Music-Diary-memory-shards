@@ -1,0 +1,8 @@
+{
+  "name": "Memory Shards: AI Music Diary",
+  "description": "An immersive, Penderecki-inspired digital diary that transforms daily photos into sonic memories and reflective prose. Experience your life through floating shards of time.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
